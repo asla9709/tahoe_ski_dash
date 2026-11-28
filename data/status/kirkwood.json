@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-11-28T08:10:45.9471781-07:00",
- "fetchedAt": "2026-11-28T15:11:09.906Z",
+ "asOf": "2026-11-28T10:09:53.8145821-07:00",
+ "fetchedAt": "2026-11-28T17:11:15.044Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -692,15 +692,15 @@
   {
    "name": "Funny Bunny",
    "area": "Timber Creek",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Gold Rush",
    "area": "Timber Creek",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -713,15 +713,15 @@
   {
    "name": "Hide N' Seek",
    "area": "Timber Creek",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "School Run",
    "area": "Timber Creek",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -785,38 +785,38 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   }
  ]
 }

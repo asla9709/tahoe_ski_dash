@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-11-28T08:01:32.1417929-07:00",
- "fetchedAt": "2026-11-28T15:10:29.215Z",
+ "asOf": "2026-11-28T10:09:02.4409947-07:00",
+ "fetchedAt": "2026-11-28T17:10:28.344Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -154,7 +154,7 @@
    "name": "Delight",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -427,7 +427,7 @@
    "name": "Lower Pioneer",
    "area": "Northwest Territory",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -504,7 +504,7 @@
    "name": "Upper Pioneer",
    "area": "Northwest Territory",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -539,7 +539,7 @@
    "name": "Moonshine",
    "area": "Terrain Parks",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "TerrainPark"
   },
   {
@@ -616,7 +616,7 @@
    "name": "Lower Burnout",
    "area": "The Backside",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -630,14 +630,14 @@
    "name": "Burnout",
    "area": "The Backside",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Challenger",
    "area": "The Backside",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -686,7 +686,7 @@
    "name": "Rail Splitter",
    "area": "The Backside",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -776,7 +776,7 @@
   {
    "name": "Comstock Express",
    "area": "Mt. Pluto",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -788,13 +788,13 @@
   {
    "name": "Highlands Gondola",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -806,7 +806,7 @@
   {
    "name": "The Big Easy Quad",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -824,7 +824,7 @@
   {
    "name": "Jeffrey Pines Carpet",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -842,7 +842,7 @@
   {
    "name": "Vista Express",
    "area": "Terrain Parks",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -860,7 +860,7 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {

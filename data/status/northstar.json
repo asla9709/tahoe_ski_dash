@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-11-28T23:55:33.4659708-07:00",
- "fetchedAt": "2026-11-29T07:00:20.486Z",
+ "asOf": "2026-11-29T08:09:03.343437-07:00",
+ "fetchedAt": "2026-11-29T15:10:20.614Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -202,8 +202,8 @@
   {
    "name": "Lookout Road",
    "area": "Mt. Pluto",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -357,7 +357,7 @@
    "name": "Wood Cutter",
    "area": "Northwest Territory",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -503,7 +503,7 @@
   {
    "name": "Upper Pioneer",
    "area": "Northwest Territory",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -693,7 +693,7 @@
    "name": "Sierra Grande",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -848,7 +848,7 @@
   {
    "name": "Backside Express",
    "area": "The Backside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {

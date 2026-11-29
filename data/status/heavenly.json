@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-11-28T10:03:17.1682396-07:00",
- "fetchedAt": "2026-11-28T17:10:51.953Z",
+ "asOf": "2026-11-29T00:00:05.0633875-07:00",
+ "fetchedAt": "2026-11-29T07:00:43.721Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -21,14 +21,14 @@
    "name": "Maggie's",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Patsy's",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -56,7 +56,7 @@
    "name": "The Meadow",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -105,14 +105,14 @@
    "name": "Mombo",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Mombo Lower",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -126,7 +126,7 @@
    "name": "Ridge Run Lower",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -140,7 +140,7 @@
    "name": "Ridge Way",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -154,7 +154,7 @@
    "name": "Sky Chute",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -511,14 +511,14 @@
    "name": "Nevada Trail",
    "area": "Nevada",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "North Bowl Upper",
    "area": "Nevada",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -532,7 +532,7 @@
    "name": "Olympic Down Hill Lower",
    "area": "Nevada",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -735,7 +735,7 @@
    "name": "Tubing Run",
    "area": "Top of Gondola",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -799,25 +799,25 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -895,7 +895,7 @@
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -925,7 +925,7 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {

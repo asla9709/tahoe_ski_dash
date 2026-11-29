@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-11-29T08:04:02.789682-07:00",
- "fetchedAt": "2026-11-29T15:10:36.500Z",
+ "asOf": "2026-11-29T10:01:50.2867866-07:00",
+ "fetchedAt": "2026-11-29T17:10:51.251Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -799,25 +799,25 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -859,7 +859,7 @@
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -895,7 +895,7 @@
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -925,7 +925,7 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {

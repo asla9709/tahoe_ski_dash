@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-11-30T09:47:17.4056314-07:00",
- "fetchedAt": "2026-11-30T17:10:46.567Z",
+ "asOf": "2026-11-30T23:59:49.783762-07:00",
+ "fetchedAt": "2026-12-01T07:00:37.424Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -265,7 +265,7 @@
   {
    "name": "Powderbowl Woods",
    "area": "California",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -799,26 +799,26 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Sky",
@@ -841,8 +841,8 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "World Cup",
@@ -859,8 +859,8 @@
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Pioneer",
@@ -925,8 +925,8 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tamarack",

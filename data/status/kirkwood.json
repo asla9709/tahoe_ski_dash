@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-11-30T09:47:15.0943822-07:00",
- "fetchedAt": "2026-11-30T17:11:02.296Z",
+ "asOf": "2026-11-30T23:58:54.9420844-07:00",
+ "fetchedAt": "2026-12-01T07:00:53.537Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -335,7 +335,7 @@
   {
    "name": "Devil's Corral",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -440,7 +440,7 @@
   {
    "name": "Jeff's Line",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -454,7 +454,7 @@
   {
    "name": "KGF",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -622,7 +622,7 @@
   {
    "name": "Glove Rock",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -785,8 +785,8 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#5 Solitude",
@@ -797,14 +797,14 @@
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#7 TC Express",

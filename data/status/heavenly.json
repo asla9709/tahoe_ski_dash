@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-01T10:02:31.1210741-07:00",
- "fetchedAt": "2026-12-01T17:10:36.388Z",
+ "asOf": "2026-12-01T23:54:10.6553793-07:00",
+ "fetchedAt": "2026-12-02T07:00:44.384Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -21,14 +21,14 @@
    "name": "Maggie's",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Patsy's",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -56,7 +56,7 @@
    "name": "The Meadow",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -126,7 +126,7 @@
    "name": "Ridge Run Lower",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -140,7 +140,7 @@
    "name": "Ridge Way",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -735,7 +735,7 @@
    "name": "Tubing Run",
    "area": "Top of Gondola",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -799,25 +799,25 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -859,7 +859,7 @@
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -925,7 +925,7 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {

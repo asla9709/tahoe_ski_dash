@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-02T10:02:13.7672586-07:00",
- "fetchedAt": "2026-12-02T17:10:50.414Z",
+ "asOf": "2026-12-02T23:56:33.6822645-07:00",
+ "fetchedAt": "2026-12-03T07:00:52.869Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -799,7 +799,7 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -811,13 +811,13 @@
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -895,7 +895,7 @@
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {

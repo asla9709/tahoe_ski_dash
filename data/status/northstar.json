@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-03T00:00:01.6861122-07:00",
- "fetchedAt": "2026-12-03T07:00:29.423Z",
+ "asOf": "2026-12-03T08:06:48.8580709-07:00",
+ "fetchedAt": "2026-12-03T15:10:29.406Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -301,7 +301,7 @@
    "name": "Surprise",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -406,7 +406,7 @@
    "name": "Goldmine",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -427,7 +427,7 @@
    "name": "Lower Pioneer",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -504,7 +504,7 @@
    "name": "Upper Pioneer",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {

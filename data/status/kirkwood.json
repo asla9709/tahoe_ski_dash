@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-04T08:04:00.8277838-07:00",
- "fetchedAt": "2026-12-04T15:10:51.662Z",
+ "asOf": "2026-12-04T10:10:45.5558815-07:00",
+ "fetchedAt": "2026-12-04T17:11:00.992Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -329,7 +329,7 @@
    "name": "Buckboard",
    "area": "Frontside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -511,7 +511,7 @@
    "name": "Sentinel",
    "area": "Frontside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -539,7 +539,7 @@
    "name": "Stump Run",
    "area": "Frontside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -567,7 +567,7 @@
    "name": "Zachary",
    "area": "Frontside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -791,7 +791,7 @@
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -809,13 +809,13 @@
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   }
  ]

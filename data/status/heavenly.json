@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-04T08:05:58.4323196-07:00",
- "fetchedAt": "2026-12-04T15:10:35.976Z",
+ "asOf": "2026-12-04T10:03:11.5191191-07:00",
+ "fetchedAt": "2026-12-04T17:10:44.781Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -799,25 +799,25 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -859,7 +859,7 @@
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -925,8 +925,8 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Tamarack",

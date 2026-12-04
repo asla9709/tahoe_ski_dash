@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-03T10:08:47.6058856-07:00",
- "fetchedAt": "2026-12-03T17:10:45.675Z",
+ "asOf": "2026-12-03T23:54:12.7194542-07:00",
+ "fetchedAt": "2026-12-04T07:00:52.675Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -21,14 +21,14 @@
    "name": "Maggie's",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Patsy's",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -56,7 +56,7 @@
    "name": "The Meadow",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -90,7 +90,7 @@
   {
    "name": "Liz's Lower",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -126,21 +126,21 @@
    "name": "Ridge Run Lower",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Ridge Run Upper",
    "area": "California",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Ridge Way",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -168,7 +168,7 @@
    "name": "Stein's Way",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -735,7 +735,7 @@
    "name": "Tubing Run",
    "area": "Top of Gondola",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -799,32 +799,32 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Sky",
    "area": "California",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "First Ride",
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -859,7 +859,7 @@
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -925,7 +925,7 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "OnHold",
+   "status": "Closed",
    "open": false
   },
   {
@@ -949,8 +949,8 @@
   {
    "name": "Tube Lift",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Red Fir",

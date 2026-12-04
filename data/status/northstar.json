@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-03T23:57:18.4353408-07:00",
- "fetchedAt": "2026-12-04T07:00:29.311Z",
+ "asOf": "2026-12-04T08:09:50.5740875-07:00",
+ "fetchedAt": "2026-12-04T15:10:20.281Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -133,14 +133,14 @@
    "name": "Cascades",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Cat's Face",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -350,7 +350,7 @@
    "name": "The Gulch",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -406,7 +406,7 @@
    "name": "Goldmine",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {

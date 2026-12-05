@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-05T08:05:31.7023243-07:00",
- "fetchedAt": "2026-12-05T15:10:20.546Z",
+ "asOf": "2026-12-05T10:01:10.8295473-07:00",
+ "fetchedAt": "2026-12-05T17:10:29.085Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -384,14 +384,14 @@
   {
    "name": "Cowboy Pass",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Deerskin",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -426,14 +426,14 @@
   {
    "name": "Lower Pioneer",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Northern Lights",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -776,8 +776,8 @@
   {
    "name": "Comstock Express",
    "area": "Mt. Pluto",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Rendezvous Triple",
@@ -788,14 +788,14 @@
   {
    "name": "Highlands Gondola",
    "area": "Northwest Territory",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Tahoe Zephyr Express",
@@ -806,8 +806,8 @@
   {
    "name": "The Big Easy Quad",
    "area": "Northwest Territory",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Timberline Triple",
@@ -824,8 +824,8 @@
   {
    "name": "Jeffrey Pines Carpet",
    "area": "Northwest Territory",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Juniper Carpet",
@@ -842,8 +842,8 @@
   {
    "name": "Vista Express",
    "area": "Terrain Parks",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Backside Express",
@@ -860,8 +860,8 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Village Express",

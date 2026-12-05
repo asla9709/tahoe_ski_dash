@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-05T08:08:29.2274367-07:00",
- "fetchedAt": "2026-12-05T15:11:00.206Z",
+ "asOf": "2026-12-05T10:02:04.6713035-07:00",
+ "fetchedAt": "2026-12-05T17:11:07.779Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -300,7 +300,7 @@
   {
    "name": "Uphill Access",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Unknown"
   },
@@ -329,7 +329,7 @@
    "name": "Buckboard",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -511,14 +511,14 @@
    "name": "Sentinel",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Short Spoke",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -539,7 +539,7 @@
    "name": "Stump Run",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -567,7 +567,7 @@
    "name": "Zachary",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -785,37 +785,49 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
+   "open": true
+  },
+  {
+   "name": "#12 Ski School Magic Carpet",
+   "area": "Timber Creek",
+   "status": "Open",
+   "open": true
+  },
+  {
+   "name": "#13 Public Magic Carpet",
+   "area": "Timber Creek",
+   "status": "Open",
    "open": true
   }
  ]

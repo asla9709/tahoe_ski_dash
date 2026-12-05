@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-04T10:10:45.5558815-07:00",
- "fetchedAt": "2026-12-04T17:11:00.992Z",
+ "asOf": "2026-12-04T23:55:02.2780119-07:00",
+ "fetchedAt": "2026-12-05T07:01:00.424Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -139,14 +139,14 @@
   {
    "name": "Palisades Bowl",
    "area": "Bowls",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Reuter Bowl",
    "area": "Bowls",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -440,7 +440,7 @@
   {
    "name": "Jeff's Line",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -622,7 +622,7 @@
   {
    "name": "Glove Rock",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -791,7 +791,7 @@
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -809,13 +809,13 @@
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   }
  ]

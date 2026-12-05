@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-04T23:52:32.1610547-07:00",
- "fetchedAt": "2026-12-05T07:00:20.845Z",
+ "asOf": "2026-12-05T08:05:31.7023243-07:00",
+ "fetchedAt": "2026-12-05T15:10:20.546Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -140,7 +140,7 @@
    "name": "Cat's Face",
    "area": "Mt. Pluto",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -665,7 +665,7 @@
    "name": "Monument Glade",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -686,14 +686,14 @@
    "name": "Rail Splitter",
    "area": "The Backside",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Sierra Grande",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {

@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-05T23:59:19.8407023-07:00",
- "fetchedAt": "2026-12-06T07:00:20.438Z",
+ "asOf": "2026-12-06T08:04:28.6613718-07:00",
+ "fetchedAt": "2026-12-06T15:10:21.404Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -168,7 +168,7 @@
    "name": "Dutchman",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -238,14 +238,14 @@
    "name": "The Chute",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "The Flume",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -693,7 +693,7 @@
    "name": "Sierra Grande",
    "area": "The Backside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {

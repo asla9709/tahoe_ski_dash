@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-06T23:51:35.0236861-07:00",
- "fetchedAt": "2026-12-07T07:00:20.852Z",
+ "asOf": "2026-12-07T08:04:27.0645889-07:00",
+ "fetchedAt": "2026-12-07T15:10:29.806Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -224,7 +224,7 @@
    "name": "Powder Bowl",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -238,7 +238,7 @@
    "name": "The Chute",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -315,7 +315,7 @@
    "name": "Tonini's",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -587,8 +587,8 @@
   {
    "name": "Backdoor",
    "area": "The Backside",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -615,7 +615,7 @@
   {
    "name": "Lower Burnout",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -630,7 +630,7 @@
    "name": "Burnout",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -665,7 +665,7 @@
    "name": "Monument Glade",
    "area": "The Backside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -686,7 +686,7 @@
    "name": "Rail Splitter",
    "area": "The Backside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {

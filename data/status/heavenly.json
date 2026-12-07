@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-06T10:10:28.1905675-07:00",
- "fetchedAt": "2026-12-06T17:10:45.005Z",
+ "asOf": "2026-12-06T23:55:43.253843-07:00",
+ "fetchedAt": "2026-12-07T07:00:36.985Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -734,7 +734,7 @@
   {
    "name": "Tubing Run",
    "area": "Top of Gondola",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Green"
   },
@@ -799,31 +799,31 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Sky",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -835,13 +835,13 @@
   {
    "name": "Groove",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -859,7 +859,7 @@
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -895,8 +895,8 @@
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Boulder",
@@ -925,7 +925,7 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -949,8 +949,8 @@
   {
    "name": "Tube Lift",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Red Fir",

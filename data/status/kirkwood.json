@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-08T08:06:51.2345358-07:00",
- "fetchedAt": "2026-12-08T15:11:07.150Z",
+ "asOf": "2026-12-08T10:05:34.1303195-07:00",
+ "fetchedAt": "2026-12-08T17:10:59.994Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -756,7 +756,7 @@
    "name": "Jambi's Jaunt",
    "area": "Timber Creek",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -785,49 +785,49 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#12 Ski School Magic Carpet",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#13 Public Magic Carpet",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   }
  ]

@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-08T08:09:52.3658906-07:00",
- "fetchedAt": "2026-12-08T15:10:28.708Z",
+ "asOf": "2026-12-08T10:08:03.9842339-07:00",
+ "fetchedAt": "2026-12-08T17:10:28.900Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -203,7 +203,7 @@
    "name": "Lookout Road",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -315,7 +315,7 @@
    "name": "Tonini's",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -776,8 +776,8 @@
   {
    "name": "Comstock Express",
    "area": "Mt. Pluto",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Rendezvous Triple",
@@ -788,14 +788,14 @@
   {
    "name": "Highlands Gondola",
    "area": "Northwest Territory",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Tahoe Zephyr Express",
@@ -806,8 +806,8 @@
   {
    "name": "The Big Easy Quad",
    "area": "Northwest Territory",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Timberline Triple",
@@ -824,8 +824,8 @@
   {
    "name": "Jeffrey Pines Carpet",
    "area": "Northwest Territory",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Juniper Carpet",
@@ -842,14 +842,14 @@
   {
    "name": "Vista Express",
    "area": "Terrain Parks",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Backside Express",
    "area": "The Backside",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Promised Land Express",
@@ -860,8 +860,8 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Closed",
-   "open": false
+   "status": "Open",
+   "open": true
   },
   {
    "name": "Village Express",

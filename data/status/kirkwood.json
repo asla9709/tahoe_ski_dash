@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-09T08:06:50.6871612-07:00",
- "fetchedAt": "2026-12-09T15:11:00.811Z",
+ "asOf": "2026-12-09T10:05:02.1590353-07:00",
+ "fetchedAt": "2026-12-09T17:11:00.701Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -216,77 +216,77 @@
   {
    "name": "Caples - Kiddie Kilometer",
    "area": "Cross Country Center",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Caples - Waldear Academy - 1km",
    "area": "Cross Country Center",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "*Caples Trail System",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "*Schneider Trail System - 15+km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - Beaver Pond - .6km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - Caples Creek - 2.5km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - Granite Rock - 1km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - High Trail - 2km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - High Trail Ext. - .5km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - Jobes Jaunt - 1km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - Lynx - 3km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -518,7 +518,7 @@
    "name": "Short Spoke",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -756,7 +756,7 @@
    "name": "Jambi's Jaunt",
    "area": "Timber Creek",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {

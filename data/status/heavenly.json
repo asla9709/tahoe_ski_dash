@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-09T08:04:06.7590024-07:00",
- "fetchedAt": "2026-12-09T15:10:44.518Z",
+ "asOf": "2026-12-09T10:02:05.5018907-07:00",
+ "fetchedAt": "2026-12-09T17:10:45.095Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -62,7 +62,7 @@
   {
    "name": "California Trail Lower",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -433,7 +433,7 @@
   {
    "name": "Cosmic Wave",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -454,7 +454,7 @@
   {
    "name": "Dipper Return Upper",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -629,7 +629,7 @@
   {
    "name": "Dipper Line",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -650,7 +650,7 @@
   {
    "name": "Milky Way",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -713,7 +713,7 @@
   {
    "name": "Black Bear Hollow",
    "area": "Top of Gondola",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },

@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-08T10:05:34.1303195-07:00",
- "fetchedAt": "2026-12-08T17:10:59.994Z",
+ "asOf": "2026-12-08T23:55:50.933946-07:00",
+ "fetchedAt": "2026-12-09T07:01:15.593Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -785,49 +785,49 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#12 Ski School Magic Carpet",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#13 Public Magic Carpet",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   }
  ]

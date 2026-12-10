@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-09T23:55:50.9211623-07:00",
- "fetchedAt": "2026-12-10T07:00:28.618Z",
+ "asOf": "2026-12-10T08:04:31.6897488-07:00",
+ "fetchedAt": "2026-12-10T15:10:28.634Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -301,7 +301,7 @@
    "name": "Surprise",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -686,7 +686,7 @@
    "name": "Rail Splitter",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {

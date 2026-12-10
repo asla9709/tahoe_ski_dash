@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-09T10:02:05.5018907-07:00",
- "fetchedAt": "2026-12-09T17:10:45.095Z",
+ "asOf": "2026-12-09T23:57:15.7740359-07:00",
+ "fetchedAt": "2026-12-10T07:00:51.835Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -21,14 +21,14 @@
    "name": "Maggie's",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Patsy's",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -56,7 +56,7 @@
    "name": "The Meadow",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -70,7 +70,7 @@
    "name": "Canyonland Left",
    "area": "California",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -97,7 +97,7 @@
   {
    "name": "Liz's Upper",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -279,7 +279,7 @@
   {
    "name": "Ski Way Glades",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -377,15 +377,15 @@
   {
    "name": "Aries",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Big Dipper",
    "area": "Nevada",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -413,7 +413,7 @@
    "name": "Comet",
    "area": "Nevada",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -447,7 +447,7 @@
   {
    "name": "Dipper Return Lower",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -482,7 +482,7 @@
   {
    "name": "Jack's",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -511,20 +511,20 @@
    "name": "Nevada Trail",
    "area": "Nevada",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "North Bowl Upper",
    "area": "Nevada",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Nova",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -532,7 +532,7 @@
    "name": "Olympic Down Hill Lower",
    "area": "Nevada",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -545,8 +545,8 @@
   {
    "name": "Orion",
    "area": "Nevada",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -560,7 +560,7 @@
    "name": "Pepi's",
    "area": "Nevada",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -735,7 +735,7 @@
    "name": "Tubing Run",
    "area": "Top of Gondola",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -895,7 +895,7 @@
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -943,8 +943,8 @@
   {
    "name": "Bear Cave",
    "area": "Top of Gondola",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Tube Lift",

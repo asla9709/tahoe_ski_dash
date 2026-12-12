@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-11T10:03:20.2033316-07:00",
- "fetchedAt": "2026-12-11T17:10:44.278Z",
+ "asOf": "2026-12-11T23:54:20.0723418-07:00",
+ "fetchedAt": "2026-12-12T07:00:44.105Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -799,31 +799,31 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Sky",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -859,7 +859,7 @@
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -877,7 +877,7 @@
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -895,7 +895,7 @@
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -925,25 +925,25 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Tamarack",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Big Easy",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Bear Cave",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {

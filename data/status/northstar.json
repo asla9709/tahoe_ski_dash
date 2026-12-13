@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-12T23:57:47.1332965-07:00",
- "fetchedAt": "2026-12-13T07:00:20.985Z",
+ "asOf": "2026-12-13T08:04:02.7909705-07:00",
+ "fetchedAt": "2026-12-13T15:10:21.530Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -14,14 +14,14 @@
    "name": "Schwarzstrasse",
    "area": "Lookout Mountain",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Washoe",
    "area": "Lookout Mountain",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -224,7 +224,7 @@
    "name": "Powder Bowl",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -238,14 +238,14 @@
    "name": "The Chute",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "The Flume",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -315,7 +315,7 @@
    "name": "Tonini's",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -616,7 +616,7 @@
    "name": "Lower Burnout",
    "area": "The Backside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -665,7 +665,7 @@
    "name": "Monument Glade",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {

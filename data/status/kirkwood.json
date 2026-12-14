@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-14T08:09:12.3220709-07:00",
- "fetchedAt": "2026-12-14T15:11:09.820Z",
+ "asOf": "2026-12-14T10:07:39.9837589-07:00",
+ "fetchedAt": "2026-12-14T17:11:06.793Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -42,7 +42,7 @@
    "name": "Lower Elevator Shaft",
    "area": "Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -167,42 +167,42 @@
   {
    "name": "Schneider-Barn Loop-.5km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Schneider-Juniper-2.7km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Schneider-Last Round Up-1.9km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Schneider-Outpost-1.7km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Schneider-Rambler-2.3km",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Schneider-Coyote Pass-.8KM",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -217,14 +217,14 @@
    "name": "Caples - Kiddie Kilometer",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Caples - Waldear Academy - 1km",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -315,7 +315,7 @@
    "name": "Snowkirk",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -756,7 +756,7 @@
    "name": "Jambi's Jaunt",
    "area": "Timber Creek",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -803,49 +803,49 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#12 Ski School Magic Carpet",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {

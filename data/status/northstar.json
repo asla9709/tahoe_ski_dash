@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-14T23:58:08.1399694-07:00",
- "fetchedAt": "2026-12-15T07:00:20.529Z",
+ "asOf": "2026-12-15T08:07:58.1438646-07:00",
+ "fetchedAt": "2026-12-15T15:10:28.473Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -140,7 +140,7 @@
    "name": "Cat's Face",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -168,7 +168,7 @@
    "name": "Dutchman",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -238,7 +238,7 @@
    "name": "The Chute",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -315,7 +315,7 @@
    "name": "Tonini's",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -616,7 +616,7 @@
    "name": "Lower Burnout",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -630,14 +630,14 @@
    "name": "Burnout",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Challenger",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {

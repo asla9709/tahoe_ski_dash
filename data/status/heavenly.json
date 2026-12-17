@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-16T10:01:32.6951583-07:00",
- "fetchedAt": "2026-12-16T17:10:42.834Z",
+ "asOf": "2026-12-16T23:59:50.1208784-07:00",
+ "fetchedAt": "2026-12-17T07:00:36.654Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -370,7 +370,7 @@
   {
    "name": "$100 Saddle",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -405,7 +405,7 @@
   {
    "name": "Cloud Nine",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -538,7 +538,7 @@
   {
    "name": "Olympic Down Hill Upper",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -601,7 +601,7 @@
   {
    "name": "The Pines",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -877,7 +877,7 @@
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -889,13 +889,13 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -925,19 +925,19 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Tamarack",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Big Easy",
    "area": "Top of Gondola",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {

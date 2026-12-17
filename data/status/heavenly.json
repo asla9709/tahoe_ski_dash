@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-17T08:02:50.1429195-07:00",
- "fetchedAt": "2026-12-17T15:10:51.581Z",
+ "asOf": "2026-12-17T10:02:47.2803939-07:00",
+ "fetchedAt": "2026-12-17T17:10:44.739Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -342,7 +342,7 @@
   {
    "name": "Groove Terrain Park",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "TerrainPark"
   },
@@ -538,7 +538,7 @@
   {
    "name": "Olympic Down Hill Upper",
    "area": "Nevada",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -799,31 +799,31 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Sky",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -877,7 +877,7 @@
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -889,13 +889,13 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -925,19 +925,19 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Tamarack",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Big Easy",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {

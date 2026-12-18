@@ -1,13 +1,13 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-18T08:07:27.253086-07:00",
- "fetchedAt": "2026-12-18T15:10:58.891Z",
+ "asOf": "2026-12-18T10:03:27.9574894-07:00",
+ "fetchedAt": "2026-12-18T17:11:14.320Z",
  "trails": [
   {
    "name": "Bud's Alley",
    "area": "Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -49,7 +49,7 @@
    "name": "Upper Elevator Shaft",
    "area": "Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -315,7 +315,7 @@
    "name": "Snowkirk",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -803,43 +803,43 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {

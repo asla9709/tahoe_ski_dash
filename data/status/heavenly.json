@@ -1,12 +1,12 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-19T08:08:15.999198-07:00",
- "fetchedAt": "2026-12-19T15:10:50.413Z",
+ "asOf": "2026-12-19T10:06:02.5246122-07:00",
+ "fetchedAt": "2026-12-19T17:10:53.025Z",
  "trails": [
   {
    "name": "Enchanted Forest",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },
@@ -49,7 +49,7 @@
    "name": "Sky Chute 2",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -727,7 +727,7 @@
   {
    "name": "Red Fir",
    "area": "Top of Gondola",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },
@@ -790,7 +790,7 @@
   {
    "name": "Von Schmidt Upper",
    "area": "Top of Gondola",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   }
@@ -799,31 +799,31 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Sky",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -835,13 +835,13 @@
   {
    "name": "Groove",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -853,13 +853,13 @@
   {
    "name": "Enchanted Forest",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -871,13 +871,13 @@
   {
    "name": "Comet",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -889,13 +889,13 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -925,37 +925,37 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Tamarack",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Big Easy",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Bear Cave",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Tube Lift",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Red Fir",
    "area": "Top of Gondola",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   }
  ]

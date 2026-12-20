@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-20T08:02:13.2347974-07:00",
- "fetchedAt": "2026-12-20T15:10:43.527Z",
+ "asOf": "2026-12-20T10:08:33.5025087-07:00",
+ "fetchedAt": "2026-12-20T17:10:49.743Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -799,32 +799,32 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Sky",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "First Ride",
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -871,14 +871,14 @@
   {
    "name": "Comet",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "North Bowl",
@@ -889,13 +889,13 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -925,38 +925,38 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tamarack",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Big Easy",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Bear Cave",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tube Lift",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Red Fir",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   }
  ]
 }

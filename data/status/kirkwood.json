@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-20T10:01:34.3053354-07:00",
- "fetchedAt": "2026-12-20T17:11:05.637Z",
+ "asOf": "2026-12-21T00:00:15.9448892-07:00",
+ "fetchedAt": "2026-12-21T07:01:06.856Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -132,21 +132,21 @@
   {
    "name": "Eagle Bowl",
    "area": "Bowls",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Palisades Bowl",
    "area": "Bowls",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Reuter Bowl",
    "area": "Bowls",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -440,7 +440,7 @@
   {
    "name": "Jeff's Line",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -454,7 +454,7 @@
   {
    "name": "KGF",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -622,7 +622,7 @@
   {
    "name": "Glove Rock",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -636,7 +636,7 @@
   {
    "name": "Norm's Nose",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -797,61 +797,61 @@
   {
    "name": "#4 Sunrise",
    "area": "Backside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#12 Ski School Magic Carpet",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#13 Public Magic Carpet",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   }
  ]

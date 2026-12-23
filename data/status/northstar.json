@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-22T23:58:30.5349585-07:00",
- "fetchedAt": "2026-12-23T07:00:28.981Z",
+ "asOf": "2026-12-23T08:08:04.6468365-07:00",
+ "fetchedAt": "2026-12-23T15:10:29.468Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -168,7 +168,7 @@
    "name": "Dutchman",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -238,7 +238,7 @@
    "name": "The Chute",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -301,7 +301,7 @@
    "name": "Surprise",
    "area": "Mt. Pluto",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -315,14 +315,14 @@
    "name": "Tonini's",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Upper Grouse Alley",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -392,7 +392,7 @@
    "name": "Deerskin",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -573,7 +573,7 @@
   {
    "name": "The Straits",
    "area": "Terrain Parks",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "TerrainPark"
   },
@@ -637,7 +637,7 @@
    "name": "Challenger",
    "area": "The Backside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -693,7 +693,7 @@
    "name": "Sierra Grande",
    "area": "The Backside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {

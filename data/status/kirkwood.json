@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-22T23:54:29.4032657-07:00",
- "fetchedAt": "2026-12-23T07:01:15.650Z",
+ "asOf": "2026-12-23T08:09:18.2058483-07:00",
+ "fetchedAt": "2026-12-23T15:11:00.918Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -217,14 +217,14 @@
    "name": "Caples - Kiddie Kilometer",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Caples - Waldear Academy - 1km",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -280,7 +280,7 @@
    "name": "Caples - Jobes Jaunt - 1km",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -296,13 +296,6 @@
    "open": true,
    "groomed": false,
    "difficulty": "Blue"
-  },
-  {
-   "name": "Uphill Access",
-   "area": "Cross Country Center",
-   "open": true,
-   "groomed": false,
-   "difficulty": "Unknown"
   },
   {
    "name": "Hay Flat",

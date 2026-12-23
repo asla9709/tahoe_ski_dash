@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-22T10:09:08.4826402-07:00",
- "fetchedAt": "2026-12-22T17:10:20.694Z",
+ "asOf": "2026-12-22T23:58:30.5349585-07:00",
+ "fetchedAt": "2026-12-23T07:00:28.981Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -140,7 +140,7 @@
    "name": "Cat's Face",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -160,7 +160,7 @@
   {
    "name": "Drop Off",
    "area": "Mt. Pluto",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -350,7 +350,7 @@
    "name": "The Gulch",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -370,7 +370,7 @@
   {
    "name": "Boondocks",
    "area": "Northwest Territory",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -392,7 +392,7 @@
    "name": "Deerskin",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -412,7 +412,7 @@
   {
    "name": "Home Run",
    "area": "Northwest Territory",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -637,7 +637,7 @@
    "name": "Challenger",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -693,7 +693,7 @@
    "name": "Sierra Grande",
    "area": "The Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -755,7 +755,7 @@
   {
    "name": "The Woods",
    "area": "Village at Northstar",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   }
@@ -776,8 +776,8 @@
   {
    "name": "Comstock Express",
    "area": "Mt. Pluto",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Rendezvous Triple",
@@ -794,20 +794,20 @@
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tahoe Zephyr Express",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "The Big Easy Quad",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Timberline Triple",
@@ -824,8 +824,8 @@
   {
    "name": "Jeffrey Pines Carpet",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Juniper Carpet",
@@ -836,14 +836,14 @@
   {
    "name": "Sugar Pine Carpet",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Vista Express",
    "area": "Terrain Parks",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Backside Express",
@@ -860,14 +860,14 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Village Express",
    "area": "Village at Northstar",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "The Spruces Carpet",

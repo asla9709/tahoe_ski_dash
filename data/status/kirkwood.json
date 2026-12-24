@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-23T10:07:05.0487782-07:00",
- "fetchedAt": "2026-12-23T17:11:17.659Z",
+ "asOf": "2026-12-23T23:54:50.7454957-07:00",
+ "fetchedAt": "2026-12-24T07:00:53.142Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -622,7 +622,7 @@
   {
    "name": "Hell's Delight",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -778,7 +778,7 @@
   {
    "name": "#2 Caples Crest",
    "area": "Backside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -796,43 +796,43 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -844,7 +844,7 @@
   {
    "name": "#13 Public Magic Carpet",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   }
  ]

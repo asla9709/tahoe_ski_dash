@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-23T10:08:04.2118794-07:00",
- "fetchedAt": "2026-12-23T17:10:53.236Z",
+ "asOf": "2026-12-23T23:57:34.1946453-07:00",
+ "fetchedAt": "2026-12-24T07:00:37.078Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -13,7 +13,7 @@
   {
    "name": "Groove Trail",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },
@@ -41,7 +41,7 @@
   {
    "name": "Poma Trail",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },
@@ -615,7 +615,7 @@
   {
    "name": "Bohemian Grove",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -664,14 +664,14 @@
   {
    "name": "Nevada Woods",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "North Bowl",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -692,14 +692,14 @@
   {
    "name": "Killebrew Canyon",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Extreme"
   },
   {
    "name": "Mott Canyon",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Extreme"
   },
@@ -707,7 +707,7 @@
    "name": "Big Easy",
    "area": "Top of Gondola",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -742,7 +742,7 @@
    "name": "Von Schmidt Lower",
    "area": "Top of Gondola",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -769,7 +769,7 @@
   {
    "name": "Sam's Dream",
    "area": "Top of Gondola",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -799,50 +799,50 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Sky",
    "area": "California",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "First Ride",
    "area": "California",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Groove",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "World Cup",
@@ -853,14 +853,14 @@
   {
    "name": "Enchanted Forest",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Pioneer",
@@ -871,14 +871,14 @@
   {
    "name": "Comet",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "North Bowl",
@@ -889,14 +889,14 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Boulder",
@@ -913,8 +913,8 @@
   {
    "name": "Mott",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Boulder Carpet",
@@ -925,38 +925,38 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tamarack",
    "area": "Top of Gondola",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Big Easy",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Bear Cave",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tube Lift",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Red Fir",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   }
  ]
 }

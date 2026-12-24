@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-24T08:08:30.1450081-07:00",
- "fetchedAt": "2026-12-24T15:11:09.263Z",
+ "asOf": "2026-12-24T10:06:54.8016191-07:00",
+ "fetchedAt": "2026-12-24T17:11:07.711Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -49,7 +49,7 @@
    "name": "Upper Elevator Shaft",
    "area": "Backside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -217,14 +217,14 @@
    "name": "Caples - Kiddie Kilometer",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Caples - Waldear Academy - 1km",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -280,7 +280,7 @@
    "name": "Caples - Jobes Jaunt - 1km",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -796,43 +796,43 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -844,7 +844,7 @@
   {
    "name": "#13 Public Magic Carpet",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   }
  ]

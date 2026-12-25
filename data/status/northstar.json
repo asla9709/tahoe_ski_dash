@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-25T08:04:47.9147348-07:00",
- "fetchedAt": "2026-12-25T15:10:21.263Z",
+ "asOf": "2026-12-25T10:01:14.437445-07:00",
+ "fetchedAt": "2026-12-25T17:10:28.965Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -342,7 +342,7 @@
   {
    "name": "Easy Street",
    "area": "Northwest Territory",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Green"
   },
@@ -496,14 +496,7 @@
   {
    "name": "Upper Lion's Way",
    "area": "Northwest Territory",
-   "open": false,
-   "groomed": false,
-   "difficulty": "Blue"
-  },
-  {
-   "name": "Upper Lookout Bypass",
-   "area": "Northwest Territory",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -718,13 +711,6 @@
    "difficulty": "Green"
   },
   {
-   "name": "Lynx Luge",
-   "area": "Village at Northstar",
-   "open": false,
-   "groomed": false,
-   "difficulty": "Green"
-  },
-  {
    "name": "Village Run",
    "area": "Village at Northstar",
    "open": true,
@@ -757,7 +743,7 @@
   {
    "name": "Martis Camp Express",
    "area": "Lookout Mountain",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -769,7 +755,7 @@
   {
    "name": "Comstock Express",
    "area": "Mt. Pluto",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -781,25 +767,25 @@
   {
    "name": "Highlands Gondola",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Tahoe Zephyr Express",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "The Big Easy Quad",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -817,31 +803,31 @@
   {
    "name": "Jeffrey Pines Carpet",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Juniper Carpet",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Sugar Pine Carpet",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Vista Express",
    "area": "Terrain Parks",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Backside Express",
    "area": "The Backside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -853,13 +839,13 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Village Express",
    "area": "Village at Northstar",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {

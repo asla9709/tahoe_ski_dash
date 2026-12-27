@@ -1,54 +1,54 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-27T08:10:01.3377014-07:00",
- "fetchedAt": "2026-12-27T15:11:02.457Z",
+ "asOf": "2026-12-27T10:09:00.0681269-07:00",
+ "fetchedAt": "2026-12-27T17:11:00.251Z",
  "trails": [
   {
    "name": "Bud's Alley",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Devil's Draw",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Easy Rider",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Happiness is",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Herringbone Straight",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Elevator Shaft",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Upper Elevator Shaft",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -62,14 +62,14 @@
   {
    "name": "Cold Shoulder",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Covered Wagon",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -83,49 +83,49 @@
   {
    "name": "Deadwood Spur",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Hully Gully",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Larry's Lip",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Sunnyside",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "The Wave",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Upper Devil's Draw",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Thimble Peak",
    "area": "Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -300,21 +300,21 @@
   {
    "name": "Hay Flat",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Snowkirk",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Bark Shanty",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -328,14 +328,14 @@
   {
    "name": "Devil's Corral",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Flying Carpet",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -343,20 +343,20 @@
    "name": "Home Run to Timber Creek",
    "area": "Frontside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Juniper",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Low Whiskey",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -364,7 +364,7 @@
    "name": "Lower Monte Wolfe",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -385,20 +385,20 @@
    "name": "Race Course",
    "area": "Frontside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Scott's Run",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Whiskey Slide",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -426,14 +426,14 @@
   {
    "name": "High Whiskey",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Jeff's Line",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -447,7 +447,7 @@
   {
    "name": "KGF",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -532,7 +532,7 @@
    "name": "Stump Run",
    "area": "Frontside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -545,7 +545,7 @@
   {
    "name": "Thunder Saddle",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -573,14 +573,14 @@
   {
    "name": "Bogies Slide",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
   {
    "name": "Boylemaker",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -615,21 +615,21 @@
   {
    "name": "Glove Rock",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
   {
    "name": "Hell's Delight",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
   {
    "name": "Norm's Nose",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -643,7 +643,7 @@
   {
    "name": "One Man Chute",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -657,7 +657,7 @@
   {
    "name": "Shot 5",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -678,7 +678,7 @@
   {
    "name": "Two Man Chute",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -778,61 +778,61 @@
   {
    "name": "#2 Caples Crest",
    "area": "Backside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#3 Iron Horse",
    "area": "Backside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#4 Sunrise",
    "area": "Backside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {

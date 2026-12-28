@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-27T23:55:32.4270191-07:00",
- "fetchedAt": "2026-12-28T07:00:29.598Z",
+ "asOf": "2026-12-28T08:01:46.7734594-07:00",
+ "fetchedAt": "2026-12-28T15:10:20.838Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -34,14 +34,14 @@
   {
    "name": "Gooseneck",
    "area": "Lookout Mountain",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Lookout Glade",
    "area": "Lookout Mountain",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -69,21 +69,21 @@
   {
    "name": "Sugar Pine Glade",
    "area": "Lookout Mountain",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "The Camp Glade",
    "area": "Lookout Mountain",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Webber",
    "area": "Lookout Mountain",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },

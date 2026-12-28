@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-27T10:09:00.0681269-07:00",
- "fetchedAt": "2026-12-27T17:11:00.251Z",
+ "asOf": "2026-12-27T23:56:56.1670204-07:00",
+ "fetchedAt": "2026-12-28T07:01:00.963Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -132,14 +132,14 @@
   {
    "name": "Eagle Bowl",
    "area": "Bowls",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Palisades Bowl",
    "area": "Bowls",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -778,61 +778,61 @@
   {
    "name": "#2 Caples Crest",
    "area": "Backside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#3 Iron Horse",
    "area": "Backside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#4 Sunrise",
    "area": "Backside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {

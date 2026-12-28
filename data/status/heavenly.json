@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-28T08:05:19.4681217-07:00",
- "fetchedAt": "2026-12-28T15:10:36.890Z",
+ "asOf": "2026-12-28T10:02:46.6336669-07:00",
+ "fetchedAt": "2026-12-28T17:10:52.975Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -799,25 +799,25 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -829,7 +829,7 @@
   {
    "name": "First Ride",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -877,8 +877,8 @@
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "North Bowl",
@@ -889,19 +889,19 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
    "name": "Boulder",
    "area": "Nevada",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -925,14 +925,14 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "Tamarack",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "Big Easy",

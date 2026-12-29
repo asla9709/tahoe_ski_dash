@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-28T10:02:46.6336669-07:00",
- "fetchedAt": "2026-12-28T17:10:52.975Z",
+ "asOf": "2026-12-28T23:56:50.6025728-07:00",
+ "fetchedAt": "2026-12-29T07:00:45.357Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -70,7 +70,7 @@
    "name": "Canyonland Left",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -84,7 +84,7 @@
    "name": "High Five",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -140,7 +140,7 @@
    "name": "Ridge Way",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -189,7 +189,7 @@
    "name": "Double Down",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -441,7 +441,7 @@
    "name": "Crossover",
    "area": "Nevada",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -799,25 +799,25 @@
   {
    "name": "The Tram",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Canyon",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -829,7 +829,7 @@
   {
    "name": "First Ride",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -841,7 +841,7 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -877,8 +877,8 @@
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "North Bowl",
@@ -889,19 +889,19 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "Boulder",
    "area": "Nevada",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -925,14 +925,14 @@
   {
    "name": "Gondola",
    "area": "Top of Gondola",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Tamarack",
    "area": "Top of Gondola",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Big Easy",

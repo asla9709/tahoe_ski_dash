@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-28T10:06:07.6204138-07:00",
- "fetchedAt": "2026-12-28T17:11:16.947Z",
+ "asOf": "2026-12-28T23:55:14.1850429-07:00",
+ "fetchedAt": "2026-12-29T07:01:09.741Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -790,8 +790,8 @@
   {
    "name": "#4 Sunrise",
    "area": "Backside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#6 Cornice Express",

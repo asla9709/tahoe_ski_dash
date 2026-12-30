@@ -1,124 +1,124 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-29T10:03:52.5100168-07:00",
- "fetchedAt": "2026-12-29T17:10:28.826Z",
+ "asOf": "2026-12-29T23:55:42.3716953-07:00",
+ "fetchedAt": "2026-12-30T07:00:26.590Z",
  "trails": [
   {
    "name": "Lookout Bypass",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Schwarzstrasse",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Washoe",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Boca",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Gooseneck",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Lookout Glade",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Martis",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Prosser",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Stampede",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Sugar Pine Glade",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "The Camp Glade",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Webber",
    "area": "Lookout Mountain",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Lower Main Street",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Lumberjack",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Skid Trail",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Upper Main Street",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Axe Handle",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -132,7 +132,7 @@
   {
    "name": "Cascades",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -153,126 +153,126 @@
   {
    "name": "Delight",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Drop Off",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Dutchman",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Eagle Chute",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "East Ridge",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Flying Squirrel",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Logger's Loop",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Lookout Road",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Chute",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Grouse Alley",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Luggi's",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Powder Bowl",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Stump Alley",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "The Chute",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "The Flume",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Upper Jibboom",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "West Ridge",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Crosscut",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Black"
   },
@@ -286,84 +286,84 @@
   {
    "name": "Jibboom",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Sawmill Glade",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Spring Board",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Surprise",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "The Plunge",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Tonini's",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Upper Grouse Alley",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Carpet Bowl",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Easy Street",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Lower Lion's Way",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "The Gulch",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Wood Cutter",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
@@ -377,28 +377,28 @@
   {
    "name": "Boondocks",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Christmas Tree",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Cowboy Pass",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Deerskin",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -412,35 +412,35 @@
   {
    "name": "Goldmine",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Home Run",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Hoot Owl",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Pioneer",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Northern Lights",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -461,14 +461,14 @@
   {
    "name": "Sodergren's",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "The Face",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -482,7 +482,7 @@
   {
    "name": "The Gully",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -496,14 +496,14 @@
   {
    "name": "Upper Lion's Way",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Upper Pioneer",
    "area": "Northwest Territory",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -517,7 +517,7 @@
   {
    "name": "Forerunner",
    "area": "Terrain Parks",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "TerrainPark"
   },
@@ -531,14 +531,14 @@
   {
    "name": "Moonshine",
    "area": "Terrain Parks",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "TerrainPark"
   },
   {
    "name": "Pinball",
    "area": "Terrain Parks",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "TerrainPark"
   },
@@ -552,175 +552,175 @@
   {
    "name": "Playground",
    "area": "Terrain Parks",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "TerrainPark"
   },
   {
    "name": "Sidewinder",
    "area": "Terrain Parks",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "TerrainPark"
   },
   {
    "name": "The Straits",
    "area": "Terrain Parks",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "TerrainPark"
   },
   {
    "name": "Backdoor",
    "area": "The Backside",
-   "open": true,
-   "groomed": true,
+   "open": false,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Castle Peak",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Drifter",
    "area": "The Backside",
-   "open": true,
-   "groomed": true,
+   "open": false,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Drifter Connector",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Burnout",
    "area": "The Backside",
-   "open": true,
-   "groomed": true,
+   "open": false,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "The Islands",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Burnout",
    "area": "The Backside",
-   "open": true,
-   "groomed": true,
+   "open": false,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Challenger",
    "area": "The Backside",
-   "open": true,
-   "groomed": true,
+   "open": false,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Down Under",
    "area": "The Backside",
-   "open": true,
-   "groomed": true,
+   "open": false,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Follow Me",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Iron Horse",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Monument Glade",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Polaris",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Promised Land",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Rail Splitter",
    "area": "The Backside",
-   "open": true,
-   "groomed": true,
+   "open": false,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Sierra Grande",
    "area": "The Backside",
-   "open": true,
-   "groomed": true,
+   "open": false,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "The Rapids",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Why Not",
    "area": "The Backside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Bearly",
    "area": "Village at Northstar",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Condo Run",
    "area": "Village at Northstar",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Village Run",
    "area": "Village at Northstar",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Coyote Fork",
    "area": "Village at Northstar",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -734,7 +734,7 @@
   {
    "name": "The Woods",
    "area": "Village at Northstar",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   }
@@ -743,8 +743,8 @@
   {
    "name": "Martis Camp Express",
    "area": "Lookout Mountain",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Lookout Link Platter",
@@ -755,38 +755,38 @@
   {
    "name": "Comstock Express",
    "area": "Mt. Pluto",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Rendezvous Triple",
    "area": "Mt. Pluto",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Highlands Gondola",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tahoe Zephyr Express",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "The Big Easy Quad",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Timberline Triple",
@@ -803,32 +803,32 @@
   {
    "name": "Jeffrey Pines Carpet",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Juniper Carpet",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Sugar Pine Carpet",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Vista Express",
    "area": "Terrain Parks",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Backside Express",
    "area": "The Backside",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Promised Land Express",
@@ -839,14 +839,14 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Village Express",
    "area": "Village at Northstar",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "The Spruces Carpet",

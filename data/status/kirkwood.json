@@ -1,13 +1,13 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-29T10:07:21.2966654-07:00",
- "fetchedAt": "2026-12-29T17:11:08.026Z",
+ "asOf": "2026-12-29T23:54:03.3691051-07:00",
+ "fetchedAt": "2026-12-30T07:01:03.591Z",
  "trails": [
   {
    "name": "Bud's Alley",
    "area": "Backside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -21,7 +21,7 @@
    "name": "Easy Rider",
    "area": "Backside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -139,7 +139,7 @@
   {
    "name": "Palisades Bowl",
    "area": "Bowls",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -245,7 +245,7 @@
    "name": "Caples - Beaver Pond - .6km",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -259,14 +259,14 @@
    "name": "Caples - Granite Rock - 1km",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - High Trail - 2km",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -322,7 +322,7 @@
    "name": "Buckboard",
    "area": "Frontside",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -343,7 +343,7 @@
    "name": "Home Run to Timber Creek",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -371,7 +371,7 @@
    "name": "Lower Zachary",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -385,13 +385,13 @@
    "name": "Race Course",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Scott's Run",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -433,7 +433,7 @@
   {
    "name": "Jeff's Line",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -447,7 +447,7 @@
   {
    "name": "KGF",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -476,7 +476,7 @@
    "name": "Lower Olympic",
    "area": "Frontside",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
@@ -594,7 +594,7 @@
   {
    "name": "Cliff Chute",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -615,7 +615,7 @@
   {
    "name": "Glove Rock",
    "area": "Frontside",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -778,26 +778,26 @@
   {
    "name": "#2 Caples Crest",
    "area": "Backside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#3 Iron Horse",
    "area": "Backside",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#4 Sunrise",
    "area": "Backside",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#1 Snowkirk",
@@ -808,7 +808,7 @@
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
@@ -826,13 +826,13 @@
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Open",
+   "status": "Scheduled",
    "open": true
   },
   {

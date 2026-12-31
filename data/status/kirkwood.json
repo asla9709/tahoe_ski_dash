@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-31T08:04:52.0989568-07:00",
- "fetchedAt": "2026-12-31T15:11:09.325Z",
+ "asOf": "2026-12-31T10:02:12.7314151-07:00",
+ "fetchedAt": "2026-12-31T17:11:15.117Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -210,21 +210,21 @@
    "name": "*Meadow Trail System",
    "area": "Cross Country Center",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Caples - Kiddie Kilometer",
    "area": "Cross Country Center",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Caples - Waldear Academy - 1km",
    "area": "Cross Country Center",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -245,7 +245,7 @@
    "name": "Caples - Beaver Pond - .6km",
    "area": "Cross Country Center",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -259,14 +259,14 @@
    "name": "Caples - Granite Rock - 1km",
    "area": "Cross Country Center",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Caples - High Trail - 2km",
    "area": "Cross Country Center",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -280,7 +280,7 @@
    "name": "Caples - Jobes Jaunt - 1km",
    "area": "Cross Country Center",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -301,7 +301,7 @@
    "name": "Hay Flat",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -336,14 +336,14 @@
    "name": "Flying Carpet",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Home Run to Timber Creek",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -357,35 +357,35 @@
    "name": "Low Whiskey",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Monte Wolfe",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Zachary",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Mokelumne",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Race Course",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -399,7 +399,7 @@
    "name": "Whiskey Slide",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -476,7 +476,7 @@
    "name": "Lower Olympic",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -511,7 +511,7 @@
    "name": "Short Spoke",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -553,7 +553,7 @@
    "name": "Wagon Trail",
    "area": "Frontside",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Black"
   },
   {
@@ -686,42 +686,42 @@
    "name": "Funny Bunny",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Gold Rush",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Graduation",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Hide N' Seek",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "School Run",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Squirrel Ridge",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Green"
   },
   {
@@ -735,28 +735,28 @@
    "name": "Free 'N' Easy",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Hole N' Wall",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Jambi's Jaunt",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Jane's Juant",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -770,7 +770,7 @@
    "name": "Up N' Over",
    "area": "Timber Creek",
    "open": false,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   }
  ],
@@ -802,7 +802,7 @@
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "OnHold",
+   "status": "Closed",
    "open": false
   },
   {
@@ -814,13 +814,13 @@
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "OnHold",
+   "status": "Closed",
    "open": false
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "OnHold",
+   "status": "Closed",
    "open": false
   },
   {
@@ -832,7 +832,7 @@
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "OnHold",
+   "status": "Closed",
    "open": false
   },
   {
@@ -844,7 +844,7 @@
   {
    "name": "#13 Public Magic Carpet",
    "area": "Timber Creek",
-   "status": "OnHold",
+   "status": "Closed",
    "open": false
   }
  ]

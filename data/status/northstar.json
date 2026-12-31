@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-31T08:08:59.8080863-07:00",
- "fetchedAt": "2026-12-31T15:10:29.460Z",
+ "asOf": "2026-12-31T10:06:05.5561467-07:00",
+ "fetchedAt": "2026-12-31T17:10:35.162Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -139,7 +139,7 @@
   {
    "name": "Cat's Face",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -154,13 +154,13 @@
    "name": "Delight",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Drop Off",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -195,7 +195,7 @@
   {
    "name": "Logger's Loop",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -245,7 +245,7 @@
    "name": "The Chute",
    "area": "Mt. Pluto",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -279,7 +279,7 @@
   {
    "name": "Hornet's Nest",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -307,7 +307,7 @@
   {
    "name": "Surprise",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": true,
    "difficulty": "Black"
   },
@@ -420,7 +420,7 @@
    "name": "Home Run",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -483,7 +483,7 @@
    "name": "The Gully",
    "area": "Northwest Territory",
    "open": true,
-   "groomed": true,
+   "groomed": false,
    "difficulty": "Blue"
   },
   {
@@ -699,21 +699,21 @@
   {
    "name": "Bearly",
    "area": "Village at Northstar",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Condo Run",
    "area": "Village at Northstar",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Village Run",
    "area": "Village at Northstar",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Green"
   },
@@ -767,13 +767,13 @@
   {
    "name": "Highlands Gondola",
    "area": "Northwest Territory",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -839,7 +839,7 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {

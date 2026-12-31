@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2026-12-30T23:59:26.325256-07:00",
- "fetchedAt": "2026-12-31T07:00:52.276Z",
+ "asOf": "2026-12-31T08:09:47.9213646-07:00",
+ "fetchedAt": "2026-12-31T15:10:46.050Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -811,14 +811,14 @@
   {
    "name": "Gunbarrel",
    "area": "California",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Powderbowl",
    "area": "California",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Sky",
@@ -829,8 +829,8 @@
   {
    "name": "First Ride",
    "area": "California",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Groove",
@@ -841,8 +841,8 @@
   {
    "name": "Patsy's",
    "area": "California",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "World Cup",
@@ -853,14 +853,14 @@
   {
    "name": "Enchanted Forest",
    "area": "California",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "The Meadow Carpet",
    "area": "California",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Pioneer",
@@ -895,8 +895,8 @@
   {
    "name": "Stagecoach",
    "area": "Nevada",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Boulder",

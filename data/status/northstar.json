@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2026-12-31T10:06:05.5561467-07:00",
- "fetchedAt": "2026-12-31T17:10:35.162Z",
+ "asOf": "2026-12-31T23:58:33.8138556-07:00",
+ "fetchedAt": "2027-01-01T07:00:30.770Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -755,8 +755,8 @@
   {
    "name": "Comstock Express",
    "area": "Mt. Pluto",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Rendezvous Triple",
@@ -773,8 +773,8 @@
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tahoe Zephyr Express",
@@ -821,8 +821,8 @@
   {
    "name": "Vista Express",
    "area": "Terrain Parks",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Backside Express",
@@ -839,8 +839,8 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Village Express",

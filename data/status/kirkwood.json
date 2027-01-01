@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2026-12-31T23:54:32.5809522-07:00",
- "fetchedAt": "2027-01-01T07:01:19.436Z",
+ "asOf": "2027-01-01T08:03:32.3773862-07:00",
+ "fetchedAt": "2027-01-01T15:11:17.515Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -778,74 +778,74 @@
   {
    "name": "#2 Caples Crest",
    "area": "Backside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#3 Iron Horse",
    "area": "Backside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#4 Sunrise",
    "area": "Backside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "#12 Ski School Magic Carpet",
    "area": "Timber Creek",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "#13 Public Magic Carpet",
    "area": "Timber Creek",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   }
  ]
 }

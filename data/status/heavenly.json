@@ -1,20 +1,20 @@
 {
  "resort": "heavenly",
- "asOf": "2027-01-01T08:08:00.9648068-07:00",
- "fetchedAt": "2027-01-01T15:10:53.243Z",
+ "asOf": "2027-01-01T10:05:08.500796-07:00",
+ "fetchedAt": "2027-01-01T17:10:45.307Z",
  "trails": [
   {
    "name": "Enchanted Forest",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Groove Trail",
    "area": "California",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -419,7 +419,7 @@
   {
    "name": "Comstock Lower",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -468,7 +468,7 @@
   {
    "name": "Galaxy",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -496,7 +496,7 @@
   {
    "name": "Mineshaft Lower",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -552,7 +552,7 @@
   {
    "name": "Outlaw",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -566,7 +566,7 @@
   {
    "name": "Perimeter",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -871,14 +871,14 @@
   {
    "name": "Comet",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "North Bowl",
@@ -889,8 +889,8 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "Scheduled",
-   "open": true
+   "status": "OnHold",
+   "open": false
   },
   {
    "name": "Stagecoach",

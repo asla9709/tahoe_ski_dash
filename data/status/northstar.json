@@ -1,7 +1,7 @@
 {
  "resort": "northstar",
- "asOf": "2027-01-01T10:05:32.6979967-07:00",
- "fetchedAt": "2027-01-01T17:10:29.468Z",
+ "asOf": "2027-01-01T23:59:17.8417534-07:00",
+ "fetchedAt": "2027-01-02T07:00:29.566Z",
  "trails": [
   {
    "name": "Lookout Bypass",
@@ -139,7 +139,7 @@
   {
    "name": "Cat's Face",
    "area": "Mt. Pluto",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -160,7 +160,7 @@
   {
    "name": "Drop Off",
    "area": "Mt. Pluto",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -195,7 +195,7 @@
   {
    "name": "Logger's Loop",
    "area": "Mt. Pluto",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
@@ -279,7 +279,7 @@
   {
    "name": "Hornet's Nest",
    "area": "Mt. Pluto",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -293,7 +293,7 @@
   {
    "name": "Sawmill Glade",
    "area": "Mt. Pluto",
-   "open": true,
+   "open": false,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -307,7 +307,7 @@
   {
    "name": "Surprise",
    "area": "Mt. Pluto",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Black"
   },
@@ -573,126 +573,126 @@
   {
    "name": "Backdoor",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Castle Peak",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Drifter",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Drifter Connector",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Burnout",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "The Islands",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Burnout",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Challenger",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Down Under",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Follow Me",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Iron Horse",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Monument Glade",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Polaris",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Promised Land",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Rail Splitter",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Sierra Grande",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "The Rapids",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Why Not",
    "area": "The Backside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -734,7 +734,7 @@
   {
    "name": "The Woods",
    "area": "Village at Northstar",
-   "open": false,
+   "open": true,
    "groomed": true,
    "difficulty": "Blue"
   }
@@ -773,8 +773,8 @@
   {
    "name": "Arrow Express",
    "area": "Northwest Territory",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Tahoe Zephyr Express",
@@ -821,8 +821,8 @@
   {
    "name": "Vista Express",
    "area": "Terrain Parks",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Backside Express",
@@ -839,8 +839,8 @@
   {
    "name": "Big Springs Express Gondola",
    "area": "Village at Northstar",
-   "status": "Open",
-   "open": true
+   "status": "Closed",
+   "open": false
   },
   {
    "name": "Village Express",

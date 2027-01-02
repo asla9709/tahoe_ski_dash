@@ -1,7 +1,7 @@
 {
  "resort": "heavenly",
- "asOf": "2027-01-01T10:05:08.500796-07:00",
- "fetchedAt": "2027-01-01T17:10:45.307Z",
+ "asOf": "2027-01-01T23:55:00.5047163-07:00",
+ "fetchedAt": "2027-01-02T07:00:53.346Z",
  "trails": [
   {
    "name": "Enchanted Forest",
@@ -237,14 +237,14 @@
   {
    "name": "Pinnacle Glades",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Pinnacles",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -349,7 +349,7 @@
   {
    "name": "Lakeview Terrain Park",
    "area": "California",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "TerrainPark"
   },
@@ -475,7 +475,7 @@
   {
    "name": "Galaxy Woods",
    "area": "Nevada",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -762,7 +762,7 @@
   {
    "name": "Cascade",
    "area": "Top of Gondola",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -871,14 +871,14 @@
   {
    "name": "Comet",
    "area": "Nevada",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Dipper",
    "area": "Nevada",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "North Bowl",
@@ -889,8 +889,8 @@
   {
    "name": "Olympic",
    "area": "Nevada",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "Stagecoach",
@@ -955,8 +955,8 @@
   {
    "name": "Red Fir",
    "area": "Top of Gondola",
-   "status": "Scheduled",
-   "open": true
+   "status": "Closed",
+   "open": false
   }
  ]
 }

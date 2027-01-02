@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2027-01-01T10:09:59.3097731-07:00",
- "fetchedAt": "2027-01-01T17:11:01.077Z",
+ "asOf": "2027-01-01T23:52:16.0311235-07:00",
+ "fetchedAt": "2027-01-02T07:01:17.142Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -153,7 +153,7 @@
   {
    "name": "Sentinel Bowl",
    "area": "Bowls",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -209,7 +209,7 @@
   {
    "name": "*Meadow Trail System",
    "area": "Cross Country Center",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },
@@ -342,7 +342,7 @@
   {
    "name": "Home Run to Timber Creek",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -363,28 +363,28 @@
   {
    "name": "Lower Monte Wolfe",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Zachary",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Mokelumne",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Race Course",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
@@ -412,7 +412,7 @@
   {
    "name": "Fireball",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -440,7 +440,7 @@
   {
    "name": "Jim's",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -454,14 +454,14 @@
   {
    "name": "Lightning",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Look Out Janek",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -475,35 +475,35 @@
   {
    "name": "Lower Olympic",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Monte Wolfe",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Olympic",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Rabbit Runs",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Sentinel",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -531,7 +531,7 @@
   {
    "name": "Stump Run",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -559,7 +559,7 @@
   {
    "name": "Zachary",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -587,7 +587,7 @@
   {
    "name": "Chamoix",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -720,56 +720,56 @@
   {
    "name": "Squirrel Ridge",
    "area": "Timber Creek",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Green"
   },
   {
    "name": "Ditch of Doom",
    "area": "Timber Creek",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Free 'N' Easy",
    "area": "Timber Creek",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Hole N' Wall",
    "area": "Timber Creek",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Jambi's Jaunt",
    "area": "Timber Creek",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Jane's Juant",
    "area": "Timber Creek",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Trench of Terror",
    "area": "Timber Creek",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   },
   {
    "name": "Up N' Over",
    "area": "Timber Creek",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Blue"
   }
@@ -778,74 +778,74 @@
   {
    "name": "#2 Caples Crest",
    "area": "Backside",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#3 Iron Horse",
    "area": "Backside",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#4 Sunrise",
    "area": "Backside",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#1 Snowkirk",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#10 The Wall",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#11 The Reut",
    "area": "Frontside",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "OnHold",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#9 Bunny",
    "area": "Timber Creek",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#12 Ski School Magic Carpet",
    "area": "Timber Creek",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   },
   {
    "name": "#13 Public Magic Carpet",
    "area": "Timber Creek",
-   "status": "Closed",
-   "open": false
+   "status": "Scheduled",
+   "open": true
   }
  ]
 }

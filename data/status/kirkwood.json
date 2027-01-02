@@ -1,7 +1,7 @@
 {
  "resort": "kirkwood",
- "asOf": "2027-01-02T08:06:17.9940387-07:00",
- "fetchedAt": "2027-01-02T15:11:16.773Z",
+ "asOf": "2027-01-02T10:03:10.3147406-07:00",
+ "fetchedAt": "2027-01-02T17:11:08.111Z",
  "trails": [
   {
    "name": "Bud's Alley",
@@ -210,21 +210,21 @@
    "name": "*Meadow Trail System",
    "area": "Cross Country Center",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Caples - Kiddie Kilometer",
    "area": "Cross Country Center",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Caples - Waldear Academy - 1km",
    "area": "Cross Country Center",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -301,7 +301,7 @@
    "name": "Hay Flat",
    "area": "Frontside",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -322,7 +322,7 @@
    "name": "Buckboard",
    "area": "Frontside",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -342,8 +342,8 @@
   {
    "name": "Home Run to Timber Creek",
    "area": "Frontside",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -363,29 +363,29 @@
   {
    "name": "Lower Monte Wolfe",
    "area": "Frontside",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Lower Zachary",
    "area": "Frontside",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Mokelumne",
    "area": "Frontside",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Race Course",
    "area": "Frontside",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -412,7 +412,7 @@
   {
    "name": "Fireball",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -440,7 +440,7 @@
   {
    "name": "Jim's",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -454,56 +454,56 @@
   {
    "name": "Lightning",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Look Out Janek",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Lost Cabin",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Lower Olympic",
    "area": "Frontside",
-   "open": false,
-   "groomed": false,
+   "open": true,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Monte Wolfe",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Olympic",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Rabbit Runs",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
   {
    "name": "Sentinel",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -531,7 +531,7 @@
   {
    "name": "Stump Run",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -553,13 +553,13 @@
    "name": "Wagon Trail",
    "area": "Frontside",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Black"
   },
   {
    "name": "Zachary",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "Black"
   },
@@ -587,7 +587,7 @@
   {
    "name": "Chamoix",
    "area": "Frontside",
-   "open": false,
+   "open": true,
    "groomed": false,
    "difficulty": "DoubleBlack"
   },
@@ -686,35 +686,35 @@
    "name": "Funny Bunny",
    "area": "Timber Creek",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Gold Rush",
    "area": "Timber Creek",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Graduation",
    "area": "Timber Creek",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "Hide N' Seek",
    "area": "Timber Creek",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
    "name": "School Run",
    "area": "Timber Creek",
    "open": false,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Green"
   },
   {
@@ -735,14 +735,14 @@
    "name": "Free 'N' Easy",
    "area": "Timber Creek",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
    "name": "Hole N' Wall",
    "area": "Timber Creek",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -756,7 +756,7 @@
    "name": "Jane's Juant",
    "area": "Timber Creek",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   },
   {
@@ -770,7 +770,7 @@
    "name": "Up N' Over",
    "area": "Timber Creek",
    "open": true,
-   "groomed": false,
+   "groomed": true,
    "difficulty": "Blue"
   }
  ],
@@ -796,7 +796,7 @@
   {
    "name": "#6 Cornice Express",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -808,7 +808,7 @@
   {
    "name": "#5 Solitude",
    "area": "Frontside",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
@@ -826,7 +826,7 @@
   {
    "name": "#7 TC Express",
    "area": "Timber Creek",
-   "status": "Scheduled",
+   "status": "Open",
    "open": true
   },
   {
